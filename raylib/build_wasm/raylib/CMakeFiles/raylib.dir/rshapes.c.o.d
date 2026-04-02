@@ -1,0 +1,28 @@
+raylib/CMakeFiles/raylib.dir/rshapes.c.o: \
+  /home/millan/Dev/Projects/Write_Frame_Buffer/raylib/src/rshapes.c \
+  /home/millan/Dev/Projects/Write_Frame_Buffer/raylib/src/raylib.h \
+  /home/millan/emsdk/upstream/emscripten/cache/sysroot/include/compat/stdarg.h \
+  /home/millan/emsdk/upstream/lib/clang/23/include/stdarg.h \
+  /home/millan/emsdk/upstream/emscripten/cache/sysroot/include/stdarg.h \
+  /home/millan/emsdk/upstream/lib/clang/23/include/__stdarg_header_macro.h \
+  /home/millan/emsdk/upstream/lib/clang/23/include/__stdarg___gnuc_va_list.h \
+  /home/millan/emsdk/upstream/lib/clang/23/include/__stdarg_va_list.h \
+  /home/millan/emsdk/upstream/lib/clang/23/include/__stdarg_va_arg.h \
+  /home/millan/emsdk/upstream/lib/clang/23/include/__stdarg___va_copy.h \
+  /home/millan/emsdk/upstream/lib/clang/23/include/__stdarg_va_copy.h \
+  /home/millan/emsdk/upstream/lib/clang/23/include/stdbool.h \
+  /home/millan/emsdk/upstream/emscripten/cache/sysroot/include/stdbool.h \
+  /home/millan/Dev/Projects/Write_Frame_Buffer/raylib/src/config.h \
+  /home/millan/Dev/Projects/Write_Frame_Buffer/raylib/src/rlgl.h \
+  /home/millan/emsdk/upstream/emscripten/cache/sysroot/include/compat/math.h \
+  /home/millan/emsdk/upstream/emscripten/cache/sysroot/include/math.h \
+  /home/millan/emsdk/upstream/emscripten/cache/sysroot/include/features.h \
+  /home/millan/emsdk/upstream/emscripten/cache/sysroot/include/bits/alltypes.h \
+  /home/millan/emsdk/upstream/lib/clang/23/include/float.h \
+  /home/millan/emsdk/upstream/emscripten/cache/sysroot/include/float.h \
+  /home/millan/emsdk/upstream/lib/clang/23/include/__float_header_macro.h \
+  /home/millan/emsdk/upstream/lib/clang/23/include/__float_float.h \
+  /home/millan/emsdk/upstream/lib/clang/23/include/__float_infinity_nan.h \
+  /home/millan/emsdk/upstream/emscripten/cache/sysroot/include/compat/stdlib.h \
+  /home/millan/emsdk/upstream/emscripten/cache/sysroot/include/stdlib.h \
+  /home/millan/emsdk/upstream/emscripten/cache/sysroot/include/alloca.h

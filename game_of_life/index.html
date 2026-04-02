@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Game of Life</title>
+    <meta name="viewport" content="width=device-width">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #111; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; }
+        canvas.emscripten {
+            display: block;
+            width: min(50vw, calc(50vh * 16 / 9));
+            aspect-ratio: 16 / 9;
+            image-rendering: pixelated;
+            image-rendering: crisp-edges;
+            cursor: pointer;
+        }
+        canvas.emscripten:-webkit-full-screen { width: 100vw; height: 100vh; aspect-ratio: auto; }
+        canvas.emscripten:fullscreen          { width: 100vw; height: 100vh; aspect-ratio: auto; }
+        #fs-btn {
+            background: #222; color: #fff; border: 2px solid #555;
+            padding: 8px 20px; font-family: monospace; font-size: 14px;
+            cursor: pointer; border-radius: 4px; letter-spacing: 1px;
+        }
+        #fs-btn:hover { background: #333; border-color: #aaa; }
+    </style>
+  </head>
+  <body>
+    <canvas class=emscripten id=canvas oncontextmenu=event.preventDefault() tabindex=-1></canvas>
+    <button id="fs-btn">&#x26F6; PANTALLA COMPLETA</button>
+    <script>
+        window.addEventListener('load', function() {
+            var canvas = document.getElementById('canvas');
+            canvas.addEventListener('click', function() { canvas.focus(); });
+            canvas.focus();
+
+            document.getElementById('fs-btn').addEventListener('click', function() {
+                if (!document.fullscreenElement) {
+                    canvas.requestFullscreen().catch(function() {});
+                } else {
+                    document.exitFullscreen();
+                }
+            });
+
+            document.addEventListener('fullscreenchange', function() {
+                var btn = document.getElementById('fs-btn');
+                btn.textContent = document.fullscreenElement ? '✕ SALIR' : '⛶ PANTALLA COMPLETA';
+                canvas.focus();
+            });
+        });
+
+        var Module = {
+            print: function(text) { console.log(text); },
+            canvas: (function() { return document.getElementById('canvas'); })()
+        };
+    </script>
+    <script async type="text/javascript" src="game_of_life.js"></script>
+  </body>
+</html>
